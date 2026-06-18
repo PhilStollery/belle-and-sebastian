@@ -1,0 +1,29 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/vscode/.pebble-sdk/SDKs/4.5/sdk-core/pebble/diorite/include",
+                "${workspaceFolder}/build/include",
+                "${workspaceFolder}/build/diorite",
+                "${workspaceFolder}/build"
+            ],
+            "defines": [
+                "PBL_PLATFORM_DIORITE",
+                "PBL_COLOR",
+                "PBL_ROUND",
+                "PBL_MICROPHONE",
+                "PBL_SMARTSTRAP",
+                "PBL_HEALTH",
+                "PBL_COMPASS",
+                "RELEASE"
+            ],
+            "compilerPath": "/usr/bin/gcc",
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "linux-gcc-x64"
+        }
+    ],
+    "version": 4
+}
